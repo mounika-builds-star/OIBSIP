@@ -1,25 +1,11 @@
-# ============================================================
-# HealthMate - BMI Calculator (Clean Version - No Emojis)
-# Project: Oasis Infobyte | Python Internship - Task 2
-# Developed By: Mounika
-# This version has NO emojis, so it works perfectly in Pydroid
-# ============================================================
-
 import tkinter as tk
 from tkinter import messagebox
-
-# ------------------------------------------------------------
-# 1. MAIN WINDOW SETUP
-# -----------------------------------------------------------
 app = tk.Tk()
 app.title("HealthMate - BMI Calculator | By Mounika")
 app.geometry("420x730")
 app.config(bg="#F8F9FF")
 app.resizable(False, False)
 
-# ------------------------------------------------------------
-# 2. TOP HEADER SECTION (Purple)
-# ------------------------------------------------------------
 header = tk.Frame(app, bg="#7C3AED", height=130)
 header.pack(fill="x")
 header.pack_propagate(False)
@@ -55,9 +41,6 @@ weight_entry = create_entry()
 create_label("HEIGHT (in cm)").pack(fill="x")
 height_entry = create_entry()
 
-# ------------------------------------------------------------
-# 5. GENDER SELECTION - BOY / GIRL OPTION
-# ------------------------------------------------------------
 create_label("SELECT GENDER").pack(fill="x", pady=(2, 5))
 
 gender_var = tk.StringVar(value="Girl")
@@ -81,9 +64,7 @@ girl_radio = tk.Radiobutton(
 )
 girl_radio.pack(side="left", fill="x", expand=True)
 
-# ------------------------------------------------------------
-# 6. BMI METER BAR
-# ------------------------------------------------------------
+
 tk.Label(card, text="YOUR BMI METER", font=("Arial", 10, "bold"), bg="white", fg="#9CA3AF").pack(pady=(8, 5))
 
 meter_bg = tk.Frame(card, bg="#E5E7EB", height=16)
@@ -93,9 +74,6 @@ meter_bg.pack_propagate(False)
 meter_fill = tk.Frame(meter_bg, bg="#7C3AED", width=10)
 meter_fill.pack(side="left", fill="y")
 
-# ------------------------------------------------------------
-# 7. RESULT DISPLAY AREA
-# ------------------------------------------------------------
 result_big = tk.Label(card, text="--", font=("Arial", 36, "bold"), bg="white", fg="#7C3AED")
 result_big.pack(pady=(8, 0))
 
@@ -108,9 +86,7 @@ result_tip.pack(pady=(5, 0))
 result_ideal = tk.Label(card, text="", font=("Arial", 11, "bold"), bg="white", fg="#7C3AED")
 result_ideal.pack(pady=(5, 0))
 
-# ------------------------------------------------------------
-# 8. CALCULATE FUNCTION - MAIN LOGIC
-# ------------------------------------------------------------
+
 def calculate_bmi():
     try:
         # Get user inputs
